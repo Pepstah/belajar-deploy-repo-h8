@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-
+import pandas as pd
 
 # Instance untuk FastAPI nya
 app = FastAPI()
@@ -9,7 +9,6 @@ app = FastAPI()
 
 # GET       /todos
 @app.get("/todos") # Mendefinisikan (endpoint) - GET /todos via @app.sesuatu (decorator)
-
 def ambil_data_todos():
 
     # Gw harus mengembalikan data (JSON / Dictionary)
@@ -24,7 +23,6 @@ def ambil_data_todos():
 # GET       /perkalian/angka_1/angka_2
 # GET       /perkalian/10/20
 @app.get("/perkalian/{angka_1}/{angka_2}") # Mendefinisikan (endpoint) - GET /perkalian/angka_1/angka_2 via @app.get
-
 def perkalian(angka_1: int, angka_2: int):
 
     # Pengen melakukan suatu logic (apapun itu)
@@ -41,11 +39,8 @@ def perkalian(angka_1: int, angka_2: int):
     }
 
 # Endpoint baru
-import pandas as pd
-
 # GET /pandas
 @app.get("/pandas")
-
 def baca_dari_file_csv():
 
     # Baca file csv dari pandas
