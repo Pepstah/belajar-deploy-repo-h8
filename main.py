@@ -4,7 +4,7 @@ import pandas as pd
 # Instance untuk FastAPI nya
 app = FastAPI()
 
-#Endpoint baaru
+#Endpoint baru
 # <Method>  /url
 
 # GET       /todos
